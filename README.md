@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Wael 👋
 
-<!--
-**WAELTOUKEBRI/WAELTOUKEBRI** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+IT systems professional (public sector, since 2019) moving into **Cloud & DevOps engineering**.
+**AWS Certified Solutions Architect – Associate.**
 
-Here are some ideas to get you started:
+### 🔧 Tools I work with
+Linux · Windows Server · Docker · GitLab CI · GitHub Actions · Jenkins · Terraform · AWS · Kubernetes (EKS) · Prometheus · Grafana · Loki
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📂 Featured projects
+- **[HealthSentinel](https://github.com/WAELTOUKEBRI/HealthSentinel)**: portfolio project. Microservices on AWS EKS with Terraform, a Jenkins DevSecOps pipeline (Trivy, Gitleaks, Bandit, SonarQube), ArgoCD, PLG monitoring and a SageMaker endpoint.
+- **[DevSecOps Observability Pipeline on AWS](https://github.com/WAELTOUKEBRI/DevSecOps-Observability-Pipeline-on-AWS-From-Infrastructure-to-Production)**: Terraform + GitHub Actions + Trivy + Prometheus/Grafana on EC2.
+
+### 🎓 Currently
+Bachelor's in ICT – Networks & IoT (UVT) · Preparing CCNA
+
+### 🌍 Languages
+French · Arabic · English · Spanish
+
+Open to **System Administrator, Cloud Support and DevOps** roles in Spain and France.
+📫 [LinkedIn](https://www.linkedin.com/in/wael-toukebri)
