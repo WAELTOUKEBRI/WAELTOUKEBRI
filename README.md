@@ -9,6 +9,8 @@ Linux · Windows Server · Docker · GitLab CI · GitHub Actions · Jenkins · T
 ### 📂 Featured projects
 - **[HealthSentinel](https://github.com/WAELTOUKEBRI/HealthSentinel)**: portfolio project. Microservices on AWS EKS with Terraform, a Jenkins DevSecOps pipeline (Trivy, Gitleaks, Bandit, SonarQube), ArgoCD, PLG monitoring and a SageMaker endpoint.
 - **[DevSecOps Observability Pipeline on AWS](https://github.com/WAELTOUKEBRI/DevSecOps-Observability-Pipeline-on-AWS-From-Infrastructure-to-Production)**: Terraform + GitHub Actions + Trivy + Prometheus/Grafana on EC2.
+- - **[Serverless URL Shortener](https://github.com/WAELTOUKEBRI/serverless-url-shortener)**: AWS Lambda + API Gateway + DynamoDB in Terraform, GitHub Actions CI with Gitleaks, Trivy and an end-to-end deployment to LocalStack.
+- **[Highly Available 3-Tier Architecture on AWS](https://github.com/WAELTOUKEBRI/aws-3tier-ha-terraform)**: ALB, EC2 Auto Scaling across 2 AZs and RDS Multi-AZ in modular Terraform, CI with TFLint and Trivy.
 
 ### 💼 Currently
 - **IT Systems & Operations** at a public-sector organization (since 2019): Windows Server operations, plus a Linux-based DevOps test environment (Docker, CI/CD, Prometheus/Grafana)
